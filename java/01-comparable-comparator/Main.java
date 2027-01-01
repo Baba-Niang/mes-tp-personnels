@@ -15,8 +15,18 @@ public class Main {
         afficher(telephones);
         System.out.println("-".repeat(10));
 
+        //Trie par modele, avec la classe TrieParModele, principe de comparator.
         Collections.sort(telephones, new TrieParModele());
         afficher(telephones);
+
+        //Trie par stock, ordre croissant, j'ai utiliser les lamdas.
+        Collections.sort(telephones, (a,b) -> Integer.compare(a.getStock(), b.getStock()));
+        afficher(telephones);
+        //Trie par note, ordre croissant, j'ai utiliser les lamdas au lieu d'une classe externe.
+        Collections.sort(telephones, (a,b) -> Double.compare(a.getNote(), b.getNote()));//ordre croissant.
+        Collections.reverse(telephones); // j'inverse maintenant comme lennonce demande un ordre decroissant.
+        afficher(telephones);
+
 
 
     }
