@@ -1,5 +1,6 @@
 import java.util.List;
 import java.util.ArrayList;
+import java.util.Collections;
 
 public class Main {
     public static void main(String[] args){
@@ -12,7 +13,8 @@ public class Main {
         telephones.add(new Telephone("Djembe", 120000,21, 4.4));
         
         afficher(telephones);
-
+        Collections.sort(telephones);
+        afficher(telephones);
 
     }
 
