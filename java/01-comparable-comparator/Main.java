@@ -70,7 +70,7 @@ public class Main {
                 System.out.println("Choix invalide !");
             }
 
-        }while(choix > 0 || choix < 7 );
+        }while(choix > 0 && choix < 7 );
         
 
 
