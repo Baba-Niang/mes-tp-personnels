@@ -15,10 +15,10 @@ public class Main {
         afficher(telephones);
         System.out.println("-".repeat(10));
 
-        Collections.sort(telephones);
+        Collections.sort(telephones, new TrieParModele());
         afficher(telephones);
 
-        
+
     }
 
 
