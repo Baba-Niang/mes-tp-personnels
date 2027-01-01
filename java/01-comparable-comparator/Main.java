@@ -27,6 +27,9 @@ public class Main {
         Collections.reverse(telephones); // j'inverse maintenant comme lennonce demande un ordre decroissant.
         afficher(telephones);
 
+        //Affichage telephone moins cher et plus cher;
+        System.out.println("Telephone moins cher : " + Collections.min(telephones));
+        System.out.println("Telephone plus cher : " + Collections.max(telephones));
 
 
     }
