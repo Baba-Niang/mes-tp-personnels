@@ -13,9 +13,12 @@ public class Main {
         telephones.add(new Telephone("Djembe", 120000,21, 4.4));
         
         afficher(telephones);
+        System.out.println("-".repeat(10));
+
         Collections.sort(telephones);
         afficher(telephones);
 
+        
     }
 
 
